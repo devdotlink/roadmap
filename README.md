@@ -10,10 +10,12 @@ dev.link is a free dev page. no subscriptions, no ads, no bs — from a dev, for
 - postgres — multi-tenant, row-level security
 - profiles — dev.link/~username
 - dashboard — edit your stuff
-- links — add, reorder, remove
+- links — add, reorder, remove (links management)
 - curl support — `curl dev.link/~eido` should just work
-- analytics — cdn log processing, no cookies, no tracking
+- analytics — (cdn log processing, no cookies, no tracking)
 - themes — basic customization
+- markdown profiles
+- open source (eventually)
 
 ## someday (~2028)
 
