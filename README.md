@@ -52,4 +52,4 @@ flowchart LR
 - [dev.link](https://dev.link)
 - [request an invite](https://dev.link/invite)
 - [status](https://status.dev.link)
-- [~eido](https://ei.do)
+- [~eido](https://dev.link/~eido)
