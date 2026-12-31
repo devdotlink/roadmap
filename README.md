@@ -4,16 +4,20 @@ this is where i track what i'm working on and what's next.
 
 dev.link is a free dev page. no subscriptions, no ads, no bs — from a dev, for devs.
 
-## in progress
+it is invite only for now: [dev.link/invite](https://dev.link/invite)
 
-- auth — github oauth + sessions
-- postgres — multi-tenant, row-level security
+## live
+
+- sign-in — github or password, hardware keys as second step
 - profiles — dev.link/~username
-- dashboard — edit your stuff
-- links — add, reorder, remove (links management)
+- links — add, reorder, hide, remove
+- short links — dev.link/+code
+- themes — several to pick from
+- stats — no cookies, no tracking
+
+## next
+
 - curl support — `curl dev.link/~eido` should just work
-- analytics — (cdn log processing, no cookies, no tracking)
-- themes — basic customization
 - markdown profiles
 - open source (eventually)
 
@@ -25,5 +29,6 @@ dev.link is a free dev page. no subscriptions, no ads, no bs — from a dev, for
 ## links
 
 - [dev.link](https://dev.link)
-- [sandbox.dev.link](https://sandbox.dev.link)
+- [request an invite](https://dev.link/invite)
+- [status](https://status.dev.link)
 - [~eido](https://ei.do)
